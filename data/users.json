@@ -5347,5 +5347,16 @@
     "paymentId": "PAY-RIDELESSCHAT-DD4E99B037D80675",
     "createdAt": "2026-12-11T15:50:01.156Z",
     "activatedAt": "2026-12-11T15:50:01.157Z"
+  },
+  {
+    "id": "RC-USER-9A5749EB3A4FCE08",
+    "fullName": "Anisiobi maryann ogochukwu",
+    "email": "maryannanisiobi550@gmail.com",
+    "phone": "08061759873",
+    "passwordHash": "scrypt$21d1871d9c47f10cec97470a0e640096$787aa6a43ecf9ae2042029c6323bc1894ff8d8da04dd5700ada2faabb6f8adbf5a360ca340201cc4b465cf2570b1a728b5b87382caf4754e095a200f03efdf3f",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-F04E96E60DB1E95E",
+    "createdAt": "2026-12-12T16:32:12.207Z",
+    "activatedAt": "2026-12-12T16:32:12.207Z"
   }
 ]
