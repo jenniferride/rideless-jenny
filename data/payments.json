@@ -2416,12 +2416,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1795194209945_552ab255fc",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "b8e4502647b2cee94e714678a6f86df62404d897e7a455e7ea2b62db04a6452a",
     "activation": true,
     "createdAt": "2026-11-20T17:03:31.698Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-11-20T17:53:31.698Z"
+    "activationExpiresAt": "2026-11-20T17:53:31.698Z",
+    "supersededAt": "2026-12-12T17:35:18.203Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-CDDBCB90D1043664",
@@ -73434,5 +73435,26 @@
     "processedAt": "2026-12-12T16:32:13.423Z",
     "activationExpiresAt": "2026-12-12T16:58:23.000Z",
     "approvalSource": "movantra_webhook"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-DC3ED6EB9FD203E4",
+    "reference": "rc_1797096916712_5d95842094f8",
+    "customerName": "Abubakar Tairu",
+    "email": "abubakartairu339@gmail.com",
+    "phone": "09067032524",
+    "passwordHash": "scrypt$cf7e633e3ec6eddacf349b7d29f987fb$624813c8fc1028dee3bf975e7ca3d17dda96d10ea41d7fb5ef7cbb663ca62a15e9f47f3050c9ff8c5c498ae7cc0647335a5ec998720c87d3a9905376e4be61bf",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1618915429",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "2c3ff020fce9979f3e854d61ea168fa29ca3d472efd4f09896500c88d7ed59c4",
+    "activation": true,
+    "createdAt": "2026-12-12T17:35:18.203Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-12T18:05:17.000Z"
   }
 ]
