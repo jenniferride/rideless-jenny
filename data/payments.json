@@ -70015,12 +70015,13 @@
     "accountNumber": "2643933154",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "55906d0033719dbc9d029069a77cfee1c869a38fe6cba094448250dba20015be",
     "activation": true,
     "createdAt": "2026-12-11T07:29:32.149Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-11T07:59:31.000Z"
+    "activationExpiresAt": "2026-12-11T07:59:31.000Z",
+    "supersededAt": "2026-12-14T19:51:01.733Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-BBB5DBFE0B48E3F1",
@@ -73800,5 +73801,26 @@
     "createdAt": "2026-12-14T14:04:36.814Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-14T14:34:36.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-3B34F02BA0387A47",
+    "reference": "rc_1797277860187_9aaaf04913a2",
+    "customerName": "Onwuka chidinma",
+    "email": "onwukachidinma6@gmail.com",
+    "phone": "08083791936",
+    "passwordHash": "scrypt$273cfd924eb6abfead23d72891b0ee01$ac23f229cad492375e08f376f1f3f0eaedb55e2fd1528da11bc9d949f76f76963b723abdaaf4dedb699901af22d7b381e57c5c11677af0f50b9e7733dd32e376",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0077601085",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "c6c794e6f6da6c15c9c548bc901bf4019d7e40b1668a6abec00ce0f6aad4c73c",
+    "activation": true,
+    "createdAt": "2026-12-14T19:51:01.733Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-14T20:21:01.000Z"
   }
 ]
