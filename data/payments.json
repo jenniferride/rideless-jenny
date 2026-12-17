@@ -74407,7 +74407,7 @@
     "customerName": "Ogechi Emele",
     "email": "ogechiemele48@gmail.com",
     "phone": "07038480945",
-    "passwordHash": "scrypt$d0fdc9744c657dbab6b2c599a68d005e$fb563aa026dae26f4700c40cdb4047e9dfbc1d419bb67e366904f2b965bc65a9bc6a3d1ccd7ec281dfb79d40e241212d60b8150e426d9b2c37efaee932af98d9",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -74415,11 +74415,12 @@
     "accountNumber": "2311873760",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "a8103f0bf20f89a28bca6c4eeb877cfbe0929e2d37e905bbb4b680d60d55b40e",
     "activation": true,
     "createdAt": "2026-12-17T07:01:47.080Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-17T07:31:46.000Z"
+    "processedAt": "2026-12-17T07:03:26.547Z",
+    "activationExpiresAt": "2026-12-17T07:31:46.000Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
