@@ -53224,12 +53224,13 @@
     "accountNumber": "2554553171",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "1ffff38062e4153288a8734abc1d000ac047ba64b3e81a03fcc616d718c66e44",
     "activation": true,
     "createdAt": "2026-12-06T13:57:19.431Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-06T14:27:19.000Z"
+    "activationExpiresAt": "2026-12-06T14:27:19.000Z",
+    "supersededAt": "2026-12-17T10:36:18.365Z"
   },
   {
     "id": "rc_1796566000996_07a3ae5c1df3ca27",
@@ -74507,5 +74508,26 @@
     "createdAt": "2026-12-17T10:26:30.249Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-17T10:56:29.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-7A246B2D5B6F130E",
+    "reference": "rc_1797503776974_ed0aa419e71f",
+    "customerName": "Pretty Isabella",
+    "email": "asamatthew498@gmail.com",
+    "phone": "08039191871",
+    "passwordHash": "scrypt$9bef86512b14224daa993be21803e51f$72f11e5ef83e2d8ebf7274d59baeabd3348f69c4a4fa7aeea6a2d7e90c2c300a7ba2a270d2a5f6ab0e96844ef4d998c994fa6f27677707ba799c8d084562e0f4",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3749302507",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "542c32da83323201ba2c867f63a4d79c3f345f56ec30641b910481cd666f7c75",
+    "activation": true,
+    "createdAt": "2026-12-17T10:36:18.365Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-17T11:06:18.000Z"
   }
 ]
