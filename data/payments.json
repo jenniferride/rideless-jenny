@@ -74529,5 +74529,26 @@
     "createdAt": "2026-12-17T10:36:18.365Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-17T11:06:18.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F06B047E75364F3F",
+    "reference": "rc_1797515697900_daf9924d2417",
+    "customerName": "Jamiu sherifat",
+    "email": "jamiusherifat6@gmail.com",
+    "phone": "07032324465",
+    "passwordHash": "scrypt$fc1285bf5611d7ca22731a4b3c92c837$79cd280e0075e3eb756ea79208c77863e428b613c9733ab0b93bba22aff1509f98b3eea30f90779bb4a49bc85687f3203354f10249f0533d2111830875318c7b",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2278961533",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "93752681471be14b5ac87711663319708869e076289bfb43f84c44532378b98b",
+    "activation": true,
+    "createdAt": "2026-12-17T13:54:59.463Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-17T14:24:59.000Z"
   }
 ]
