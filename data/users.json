@@ -5358,5 +5358,16 @@
     "paymentId": "PAY-RIDELESSCHAT-F04E96E60DB1E95E",
     "createdAt": "2026-12-12T16:32:12.207Z",
     "activatedAt": "2026-12-12T16:32:12.207Z"
+  },
+  {
+    "id": "RC-USER-E0818F02FAA73F7B",
+    "fullName": "Ogechi Emele",
+    "email": "ogechiemele48@gmail.com",
+    "phone": "07038480945",
+    "passwordHash": "scrypt$d0fdc9744c657dbab6b2c599a68d005e$fb563aa026dae26f4700c40cdb4047e9dfbc1d419bb67e366904f2b965bc65a9bc6a3d1ccd7ec281dfb79d40e241212d60b8150e426d9b2c37efaee932af98d9",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-CC2F61087C7A759E",
+    "createdAt": "2026-12-17T07:03:25.371Z",
+    "activatedAt": "2026-12-17T07:03:25.371Z"
   }
 ]
